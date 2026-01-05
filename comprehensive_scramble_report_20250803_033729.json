@@ -1,0 +1,524 @@
+{
+  "timestamp": "2025-08-03T03:37:29.232935",
+  "test_type": "Comprehensive Scramble Test",
+  "results": {
+    "scrambled_sequences": {
+      "easy": [
+        {
+          "test_name": "Easy_Sequence_1",
+          "scramble": "R U R'",
+          "scramble_length": 3,
+          "success": true,
+          "solve_time": 0.012999296188354492,
+          "solution": [
+            "R",
+            "U'",
+            "R'"
+          ],
+          "solution_length": 3,
+          "verified": true,
+          "efficiency_ratio": 1.0
+        },
+        {
+          "test_name": "Easy_Sequence_2",
+          "scramble": "R U R' U'",
+          "scramble_length": 4,
+          "success": true,
+          "solve_time": 0.010018110275268555,
+          "solution": [
+            "U",
+            "R",
+            "U'",
+            "R'"
+          ],
+          "solution_length": 4,
+          "verified": true,
+          "efficiency_ratio": 1.0
+        },
+        {
+          "test_name": "Easy_Sequence_3",
+          "scramble": "F R U R' U' F'",
+          "scramble_length": 6,
+          "success": true,
+          "solve_time": 0.20027685165405273,
+          "solution": [
+            "F",
+            "U",
+            "R",
+            "U'",
+            "R'",
+            "F'"
+          ],
+          "solution_length": 6,
+          "verified": true,
+          "efficiency_ratio": 1.0
+        },
+        {
+          "test_name": "Easy_Sequence_4",
+          "scramble": "R U R' F R F'",
+          "scramble_length": 6,
+          "success": true,
+          "solve_time": 0.19929790496826172,
+          "solution": [
+            "F",
+            "R'",
+            "F'",
+            "R",
+            "U'",
+            "R'"
+          ],
+          "solution_length": 6,
+          "verified": true,
+          "efficiency_ratio": 1.0
+        },
+        {
+          "test_name": "Easy_Sequence_5",
+          "scramble": "U R U' R'",
+          "scramble_length": 4,
+          "success": true,
+          "solve_time": 0.022006750106811523,
+          "solution": [
+            "R",
+            "U",
+            "R",
+            "R2",
+            "U'"
+          ],
+          "solution_length": 5,
+          "verified": true,
+          "efficiency_ratio": 1.25
+        },
+        {
+          "test_name": "Easy_Sequence_6",
+          "scramble": "R U2 R' U'",
+          "scramble_length": 4,
+          "success": true,
+          "solve_time": 52.51765537261963,
+          "solution": [
+            "R",
+            "U'",
+            "R'",
+            "B2",
+            "U",
+            "B2",
+            "U'",
+            "B2",
+            "U'",
+            "L'",
+            "U'",
+            "L",
+            "U",
+            "L",
+            "L2",
+            "U'"
+          ],
+          "solution_length": 16,
+          "verified": false,
+          "efficiency_ratio": 4.0
+        }
+      ],
+      "medium": [
+        {
+          "test_name": "Medium_Sequence_1",
+          "scramble": "R U R' U' R' F R F'",
+          "scramble_length": 8,
+          "success": false,
+          "solve_time": 19.51931619644165,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Medium_Sequence_2",
+          "scramble": "F R U' R' U' R U R' F'",
+          "scramble_length": 9,
+          "success": false,
+          "solve_time": 96.42263627052307,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Medium_Sequence_3",
+          "scramble": "R U R' F' R U R' U' R' F R2 U' R'",
+          "scramble_length": 13,
+          "success": false,
+          "solve_time": 0,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Medium_Sequence_4",
+          "scramble": "R U2 R' U' R U R' U' R U' R'",
+          "scramble_length": 11,
+          "success": false,
+          "solve_time": 0,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Medium_Sequence_5",
+          "scramble": "F R U R' U' F' R U R' U' R' F R F'",
+          "scramble_length": 14,
+          "success": false,
+          "solve_time": 227.21649718284607,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Medium_Sequence_6",
+          "scramble": "R' U' F' R U R' U' R' F R2 U' R'",
+          "scramble_length": 12,
+          "success": false,
+          "solve_time": 0.009048700332641602,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        }
+      ],
+      "hard": [
+        {
+          "test_name": "Hard_Sequence_1",
+          "scramble": "R U R' U' R' F R F' R U R' U' R' F R F' U2 R U R'",
+          "scramble_length": 20,
+          "success": false,
+          "solve_time": 1066.9601402282715,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_Sequence_2",
+          "scramble": "F R U' R' U' R U R' F' R U R' U' R' F R F' U R U' R'",
+          "scramble_length": 21,
+          "success": false,
+          "solve_time": 111.02378582954407,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_Sequence_3",
+          "scramble": "R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R U2 R' U' R U R'",
+          "scramble_length": 24,
+          "success": false,
+          "solve_time": 886.1884915828705,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_Sequence_4",
+          "scramble": "R U2 R' U' R U R' U' R U' R' F R F' U R U' R' F R U R' U' F'",
+          "scramble_length": 24,
+          "success": false,
+          "solve_time": 145.95851063728333,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_Sequence_5",
+          "scramble": "F R U R' U' F' R U R' U' R' F R F' U R U' R' U R U2 R' U'",
+          "scramble_length": 23,
+          "success": false,
+          "solve_time": 116.04977703094482,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_Sequence_6",
+          "scramble": "R U R' F' R U R' U' R' F R2 U' R' U2 R U' R' F R U R' U' F'",
+          "scramble_length": 23,
+          "success": false,
+          "solve_time": 212.18545055389404,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        }
+      ]
+    },
+    "scrambled_states": {
+      "easy": [
+        {
+          "test_name": "Easy_State_1",
+          "original_sequence": "R U R'",
+          "original_length": 3,
+          "success": true,
+          "solve_time": 0.011266708374023438,
+          "solution": [
+            "R",
+            "U'",
+            "R'"
+          ],
+          "solution_length": 3,
+          "verified": true,
+          "efficiency_ratio": 1.0
+        },
+        {
+          "test_name": "Easy_State_2",
+          "original_sequence": "R U R' U'",
+          "original_length": 4,
+          "success": true,
+          "solve_time": 0.009507894515991211,
+          "solution": [
+            "U",
+            "R",
+            "U'",
+            "R'"
+          ],
+          "solution_length": 4,
+          "verified": true,
+          "efficiency_ratio": 1.0
+        },
+        {
+          "test_name": "Easy_State_3",
+          "original_sequence": "F R U R' U' F'",
+          "original_length": 6,
+          "success": true,
+          "solve_time": 0.09144973754882812,
+          "solution": [
+            "F",
+            "U",
+            "R",
+            "U'",
+            "R'",
+            "F'"
+          ],
+          "solution_length": 6,
+          "verified": true,
+          "efficiency_ratio": 1.0
+        },
+        {
+          "test_name": "Easy_State_4",
+          "original_sequence": "R U R' F R F'",
+          "original_length": 6,
+          "success": true,
+          "solve_time": 0.08692479133605957,
+          "solution": [
+            "F",
+            "R'",
+            "F'",
+            "R",
+            "U'",
+            "R'"
+          ],
+          "solution_length": 6,
+          "verified": true,
+          "efficiency_ratio": 1.0
+        },
+        {
+          "test_name": "Easy_State_5",
+          "original_sequence": "U R U' R'",
+          "original_length": 4,
+          "success": true,
+          "solve_time": 0.016335010528564453,
+          "solution": [
+            "R",
+            "U",
+            "R",
+            "R2",
+            "U'"
+          ],
+          "solution_length": 5,
+          "verified": true,
+          "efficiency_ratio": 1.25
+        },
+        {
+          "test_name": "Easy_State_6",
+          "original_sequence": "R U2 R' U'",
+          "original_length": 4,
+          "success": true,
+          "solve_time": 36.32609820365906,
+          "solution": [
+            "R",
+            "U'",
+            "R'",
+            "B2",
+            "U",
+            "B2",
+            "U'",
+            "B2",
+            "U'",
+            "L'",
+            "U'",
+            "L",
+            "U",
+            "L",
+            "L2",
+            "U'"
+          ],
+          "solution_length": 16,
+          "verified": false,
+          "efficiency_ratio": 4.0
+        }
+      ],
+      "medium": [
+        {
+          "test_name": "Medium_State_1",
+          "original_sequence": "R U R' U' R' F R F'",
+          "original_length": 8,
+          "success": false,
+          "solve_time": 12.145976066589355,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Medium_State_2",
+          "original_sequence": "F R U' R' U' R U R' F'",
+          "original_length": 9,
+          "success": true,
+          "solve_time": 57.91542983055115,
+          "solution": [
+            "F",
+            "R",
+            "U'",
+            "R'",
+            "U",
+            "R",
+            "U",
+            "R'",
+            "F'"
+          ],
+          "solution_length": 9,
+          "verified": true,
+          "efficiency_ratio": 1.0
+        },
+        {
+          "test_name": "Medium_State_3",
+          "original_sequence": "R U R' F' R U R' U' R' F R2 U' R'",
+          "original_length": 13,
+          "success": false,
+          "solve_time": 0,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Medium_State_4",
+          "original_sequence": "R U2 R' U' R U R' U' R U' R'",
+          "original_length": 11,
+          "success": false,
+          "solve_time": 0,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Medium_State_5",
+          "original_sequence": "F R U R' U' F' R U R' U' R' F R F'",
+          "original_length": 14,
+          "success": false,
+          "solve_time": 144.48187279701233,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Medium_State_6",
+          "original_sequence": "R' U' F' R U R' U' R' F R2 U' R'",
+          "original_length": 12,
+          "success": false,
+          "solve_time": 0.010059595108032227,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        }
+      ],
+      "hard": [
+        {
+          "test_name": "Hard_State_1",
+          "original_sequence": "R U R' U' R' F R F' R U R' U' R' F R F' U2 R U R'",
+          "original_length": 20,
+          "success": false,
+          "solve_time": 640.6576662063599,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_State_2",
+          "original_sequence": "F R U' R' U' R U R' F' R U R' U' R' F R F' U R U' R'",
+          "original_length": 21,
+          "success": false,
+          "solve_time": 1518.86962723732,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_State_3",
+          "original_sequence": "R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R U2 R' U' R U R'",
+          "original_length": 24,
+          "success": false,
+          "solve_time": 538.8829967975616,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_State_4",
+          "original_sequence": "R U2 R' U' R U R' U' R U' R' F R F' U R U' R' F R U R' U' F'",
+          "original_length": 24,
+          "success": false,
+          "solve_time": 2029.724916934967,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_State_5",
+          "original_sequence": "F R U R' U' F' R U R' U' R' F R F' U R U' R' U R U2 R' U'",
+          "original_length": 23,
+          "success": false,
+          "solve_time": 1539.0524215698242,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        },
+        {
+          "test_name": "Hard_State_6",
+          "original_sequence": "R U R' F' R U R' U' R' F R2 U' R' U2 R U' R' F R U R' U' F'",
+          "original_length": 23,
+          "success": false,
+          "solve_time": 99.52562737464905,
+          "solution": [],
+          "solution_length": 0,
+          "verified": false,
+          "efficiency_ratio": 0
+        }
+      ]
+    }
+  },
+  "summary": {
+    "total_tests": 36,
+    "successful_tests": 11
+  }
+}

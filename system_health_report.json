@@ -1,0 +1,328 @@
+{
+  "timestamp": "2025-08-01 16:42:48",
+  "tests_passed": 4,
+  "tests_failed": 2,
+  "test_details": [
+    {
+      "test_name": "Difficulty Classification",
+      "passed": false,
+      "passed_count": 4,
+      "total_count": 5,
+      "details": [
+        {
+          "test_name": "Solved Cube",
+          "expected_level": "VERY_LOW",
+          "actual_level": "VERY_LOW",
+          "expected_score_range": [
+            0,
+            15
+          ],
+          "actual_score": 0,
+          "level_correct": true,
+          "score_in_range": true,
+          "passed": true
+        },
+        {
+          "test_name": "Single Move",
+          "expected_level": "LOW",
+          "actual_level": "MEDIUM",
+          "expected_score_range": [
+            15,
+            30
+          ],
+          "actual_score": 45,
+          "level_correct": false,
+          "score_in_range": false,
+          "passed": false
+        },
+        {
+          "test_name": "Two Moves",
+          "expected_level": "MEDIUM",
+          "actual_level": "MEDIUM",
+          "expected_score_range": [
+            30,
+            50
+          ],
+          "actual_score": 45,
+          "level_correct": true,
+          "score_in_range": true,
+          "passed": true
+        },
+        {
+          "test_name": "Three Moves",
+          "expected_level": "HIGH",
+          "actual_level": "HIGH",
+          "expected_score_range": [
+            40,
+            70
+          ],
+          "actual_score": 50,
+          "level_correct": true,
+          "score_in_range": true,
+          "passed": true
+        },
+        {
+          "test_name": "Your Complex",
+          "expected_level": "VERY_HIGH",
+          "actual_level": "VERY_HIGH",
+          "expected_score_range": [
+            70,
+            100
+          ],
+          "actual_score": 75,
+          "level_correct": true,
+          "score_in_range": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "test_name": "Adaptive Depth Recommendations",
+      "passed": false,
+      "passed_count": 3,
+      "total_count": 5,
+      "details": [
+        {
+          "complexity_level": "VERY_LOW",
+          "actual_p1": 8,
+          "actual_p2": 12,
+          "expected_p1_range": [
+            6,
+            10
+          ],
+          "expected_p2_range": [
+            10,
+            15
+          ],
+          "p1_in_range": true,
+          "p2_in_range": true,
+          "passed": true
+        },
+        {
+          "complexity_level": "LOW",
+          "actual_p1": 14,
+          "actual_p2": 21,
+          "expected_p1_range": [
+            8,
+            12
+          ],
+          "expected_p2_range": [
+            12,
+            18
+          ],
+          "p1_in_range": false,
+          "p2_in_range": false,
+          "passed": false
+        },
+        {
+          "complexity_level": "MEDIUM",
+          "actual_p1": 14,
+          "actual_p2": 21,
+          "expected_p1_range": [
+            10,
+            14
+          ],
+          "expected_p2_range": [
+            15,
+            20
+          ],
+          "p1_in_range": true,
+          "p2_in_range": false,
+          "passed": false
+        },
+        {
+          "complexity_level": "HIGH",
+          "actual_p1": 14,
+          "actual_p2": 21,
+          "expected_p1_range": [
+            12,
+            18
+          ],
+          "expected_p2_range": [
+            18,
+            22
+          ],
+          "p1_in_range": true,
+          "p2_in_range": true,
+          "passed": true
+        },
+        {
+          "complexity_level": "VERY_HIGH",
+          "actual_p1": 18,
+          "actual_p2": 22,
+          "expected_p1_range": [
+            16,
+            22
+          ],
+          "expected_p2_range": [
+            20,
+            25
+          ],
+          "p1_in_range": true,
+          "p2_in_range": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "test_name": "Learning System Functionality",
+      "passed": true,
+      "passed_count": 4,
+      "total_count": 4,
+      "details": [
+        {
+          "test": "Has Learning Data",
+          "passed": true,
+          "details": "Total solves: 13"
+        },
+        {
+          "test": "Success Rate Calculation",
+          "passed": true,
+          "details": "Expected: 76.9%, Actual: 76.9%"
+        },
+        {
+          "test": "Learning Activation",
+          "passed": true,
+          "details": "Should be active: True, Is active: True"
+        },
+        {
+          "test": "Complexity Distribution",
+          "passed": true,
+          "details": "Levels tracked: 5"
+        }
+      ]
+    },
+    {
+      "test_name": "Coordinate Analysis Accuracy",
+      "passed": true,
+      "passed_count": 3,
+      "total_count": 3,
+      "details": [
+        {
+          "test_name": "Solved Cube",
+          "expected": {
+            "eo": 0,
+            "co": 0,
+            "ms": 0
+          },
+          "actual": {
+            "eo": 0,
+            "co": 0,
+            "ms": 0
+          },
+          "passed": true
+        },
+        {
+          "test_name": "R Move",
+          "expected": {
+            "eo": 290,
+            "co": 109,
+            "ms": 232
+          },
+          "actual": {
+            "eo": 290,
+            "co": 109,
+            "ms": 232
+          },
+          "passed": true
+        },
+        {
+          "test_name": "Complex",
+          "expected": {
+            "eo": 2011,
+            "co": 1575,
+            "ms": 77
+          },
+          "actual": {
+            "eo": 2011,
+            "co": 1575,
+            "ms": 77
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "test_name": "Performance Prediction Accuracy",
+      "passed": true,
+      "passed_count": 5,
+      "total_count": 5,
+      "details": [
+        {
+          "complexity_level": "VERY_LOW",
+          "estimated_time": 0.05349700450897217,
+          "success_probability": 0.98,
+          "time_reasonable": true,
+          "prob_reasonable": true,
+          "passed": true
+        },
+        {
+          "complexity_level": "LOW",
+          "estimated_time": 1.0091766913731892,
+          "success_probability": 0.925,
+          "time_reasonable": true,
+          "prob_reasonable": true,
+          "passed": true
+        },
+        {
+          "complexity_level": "MEDIUM",
+          "estimated_time": 1.0091766913731892,
+          "success_probability": 0.925,
+          "time_reasonable": true,
+          "prob_reasonable": true,
+          "passed": true
+        },
+        {
+          "complexity_level": "HIGH",
+          "estimated_time": 5.149560499191284,
+          "success_probability": 0.7071428571428571,
+          "time_reasonable": true,
+          "prob_reasonable": true,
+          "passed": true
+        },
+        {
+          "complexity_level": "VERY_HIGH",
+          "estimated_time": 30.0,
+          "success_probability": 0.4,
+          "time_reasonable": true,
+          "prob_reasonable": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "test_name": "Your Complex Scramble Analysis",
+      "passed": true,
+      "passed_count": 5,
+      "total_count": 5,
+      "details": [
+        {
+          "test": "Complexity Classification",
+          "passed": true,
+          "details": "Classified as: VERY_HIGH"
+        },
+        {
+          "test": "Complexity Score",
+          "passed": true,
+          "details": "Score: 75/100"
+        },
+        {
+          "test": "Depth Recommendations",
+          "passed": true,
+          "details": "P1=18, P2=22"
+        },
+        {
+          "test": "Coordinate Values",
+          "passed": true,
+          "details": "EO=2011, CO=1575"
+        },
+        {
+          "test": "Success Probability",
+          "passed": true,
+          "details": "Probability: 40.0%"
+        }
+      ]
+    }
+  ],
+  "overall_status": "FAIR"
+}
